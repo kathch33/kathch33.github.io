@@ -109,6 +109,8 @@ li {
 .footer-nav {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 8px 22px;
 }
 
@@ -117,6 +119,7 @@ li {
 }
 
 .linkedin,
+.substack,
 .mail {
   display: inline-flex;
   align-items: center;
@@ -136,11 +139,13 @@ li {
 }
 
 .linkedin:hover,
+.substack:hover,
 .mail:hover {
   color: var(--teal);
 }
 
 .linkedin-icon,
+.substack-icon,
 .mail-icon {
   display: block;
   width: 16px;
@@ -302,8 +307,19 @@ h2 em {
 
 .hero-meta {
   margin: 28px 0 0;
-  max-width: 36em;
+  max-width: 40em;
   font-size: 18px;
+}
+
+.hero-meta a,
+.about-body a {
+  color: var(--teal);
+  text-underline-offset: 0.18em;
+}
+
+.hero-meta a:hover,
+.about-body a:hover {
+  color: var(--ink);
 }
 
 .actions {
@@ -879,11 +895,13 @@ h2 em {
 }
 
 .contact-band .linkedin,
+.contact-band .substack,
 .contact-band .mail {
   color: var(--paper);
 }
 
 .contact-band .linkedin:hover,
+.contact-band .substack:hover,
 .contact-band .mail:hover {
   color: var(--sage);
 }
@@ -1129,6 +1147,8 @@ section[id] {
 
 .site-footer a.linkedin,
 .site-footer a.linkedin:hover,
+.site-footer a.substack,
+.site-footer a.substack:hover,
 .site-footer a.mail,
 .site-footer a.mail:hover {
   color: var(--ink);
@@ -1136,6 +1156,7 @@ section[id] {
 }
 
 .site-footer a.linkedin:hover,
+.site-footer a.substack:hover,
 .site-footer a.mail:hover {
   color: var(--teal);
 }

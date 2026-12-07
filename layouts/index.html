@@ -5,7 +5,12 @@
   <img class="portrait" src="{{ "images/katherine-cheng.png" | relURL }}" alt="Katherine Cheng" width="155" height="153">
   <div class="hero-text">
     <h1 id="hero-title">{{ $p.hero.heading_before }} <em>{{ $p.hero.heading_em }}</em></h1>
-    <p class="hero-meta">{{ $p.hero.founder }}. {{ $p.hero.location }}. {{ $p.hero.languages }}.</p>
+    <p class="hero-meta">
+      {{- range $i, $role := $p.hero.roles -}}
+        {{- if gt $i 0 }} and {{ end -}}
+        {{ $role.title }} {{ if $role.url }}<a href="{{ $role.url }}" target="_blank" rel="noopener noreferrer">{{ $role.org }}</a>{{ else }}{{ $role.org }}{{ end }}
+      {{- end -}}. {{ $p.hero.location }}. {{ $p.hero.languages }}.
+    </p>
     <div class="actions">
       <a class="btn btn-solid" href="#contact">{{ $p.hero.primary_label }}</a>
       <a class="btn btn-line" href="{{ $p.linkedin.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $p.hero.secondary_label }}, opens in a new tab">{{ $p.hero.secondary_label }}</a>
@@ -19,7 +24,7 @@
   <div class="about-body">
     <p>{{ $p.about.scope }}</p>
     <p>{{ $p.about.signature }}</p>
-    <p>{{ $p.about.today }}</p>
+    <p>{{ $p.about.today.before }} <a href="{{ $p.about.today.url }}" target="_blank" rel="noopener noreferrer">{{ $p.about.today.org }}</a>. {{ $p.about.today.after }}</p>
     <p>{{ $p.about.passion }}</p>
     <div class="about-education">
       <p>{{ $p.about.addition }}</p>
@@ -136,6 +141,7 @@
     <p class="intro">{{ $p.contact.intro }}</p>
     <div class="contact-links">
       {{ partial "linkedin.html" $p.linkedin }}
+      {{ partial "substack.html" $p.substack }}
       {{ partial "mail.html" . }}
     </div>
     <form
