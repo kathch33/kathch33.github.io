@@ -40,7 +40,7 @@ Do not invent handles or URLs. The home page contact form is FormSubmit. The end
 
 ## Topic areas
 
-- Life sciences, human-led agentic AI, and the work of bridging science and business
+- Life sciences, agentic AI with people in the lead, and the work of bridging science and business
 - Scientists, hospital and university tech transfer, pharma, biotech, and investors
 - Use only the confirmed biography in AGENTS.md and data/profile.yaml
 

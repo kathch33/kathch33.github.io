@@ -2,39 +2,52 @@ description: "I bridge science and business and translate innovations into marke
 
 hero:
   eyebrow: "Life sciences"
-  heading_before: "Bridging Science and Business, Translating Innovations into"
-  heading_em: "Market Impact"
-  founder: "Founder, Kgence.ai"
-  location: "Greater Boston"
+  heading_before: "Bridging science and business, translating innovations into"
+  heading_em: "market impact"
+  location: "Boston"
   languages: "English and Mandarin"
   primary_label: "Send me a note"
   secondary_label: "Follow on LinkedIn"
+  roles:
+    - title: "CEO of"
+      org: "Kgence"
+      url: "https://kgence.ai"
+    - title: "chief business officer of"
+      org: "MultiOmics"
 
 linkedin:
   label: "LinkedIn"
   url: "https://www.linkedin.com/in/kathxcheng/"
 
+substack:
+  label: "Substack"
+  url: "https://substack.com/@kgence"
+
 about:
   eyebrow: "About"
-  opening: "I'm a life sciences business development and strategy leader who helps scientists, universities, and buyers of science find each other."
-  scope: "For more than 12 years I have helped a result become a deal. I have done that work in the lab, at a consulting firm, in pharma business development, at a small business center, and in an internship at a drug company."
-  signature: "At Boston Consulting Group I was Project Leader in the Healthcare Practice. I led commercial plans and the review of acquisitions in healthcare and in biopharma. At Moderna I worked in business development on individualized neoantigen therapy in oncology. At the Pennsylvania Small Business Development Center I prepared the investor presentation for a therapeutic human papillomavirus vaccine. The presentation led to a license with a biotech. I interned at Vertex Pharmaceuticals."
-  today: "Today I am building Kgence.ai. I help life sciences teams put AI agents on repetitive work. People keep the judgment and the relationships."
+  opening: "I'm a life sciences business development and strategy leader who helps scientists, hospitals, universities, and the people who license or fund science find each other."
+  scope: "For more than 12 years I have helped a scientific result become a deal. I have done that work in the Wilson gene therapy lab at the University of Pennsylvania, at a consulting firm, in pharma business development, at a small business center, and as an intern at a drug company."
+  signature: "At Boston Consulting Group I was Project Leader in the healthcare and biopharma practice from August 2014 to August 2021. I led commercial plans and the review of acquisitions. At Moderna I worked in business development from August 2021 to April 2026 on individualized neoantigen therapy in oncology. From 2011 to 2013, I was a life sciences consultant at the Pennsylvania Small Business Development Center. I prepared the investor presentation for a therapeutic human papillomavirus vaccine. That presentation led to a license with a biotech. I interned at Vertex Pharmaceuticals in 2012."
+  today:
+    before: "Today I am CEO of"
+    org: "Kgence"
+    url: "https://kgence.ai"
+    after: "I founded the company. I am also chief business officer of MultiOmics. At Kgence I help life sciences teams set up AI agents for repetitive work. People keep the judgment calls and the relationships."
   passion: "My passion is bridging the science with a partnership, a license, or a company."
-  addition: "In addition, I wrote a paper with MIT Professor Andrew W. Lo and others on a portfolio approach to drug development in ovarian cancer. The Journal of Investment Management published it. I was co-chair of the Harvard Business School Healthcare Alumni Conference. I spoke at various conferences such as the Harvard Asia Business Conference and Penn HealthX. I earned an M.B.A. at Harvard Business School and was trained in the Vagelos Life Sciences and Management program at the University of Pennsylvania. I work in English and in Mandarin. I work with people in Boston, New York, Philadelphia, Shanghai, and Beijing."
+  addition: "In addition, I wrote a 2019 paper with MIT Professor Andrew W. Lo and others on a portfolio approach to drug development in ovarian cancer. The Journal of Investment Management published it. I was co-chair of the Harvard Business School Healthcare Alumni Conference. I am part of the Harvard Business School and Wharton healthcare alumni networks. I spoke at the Harvard Asia Business Conference and at Penn HealthX. I earned an MBA at Harvard Business School from 2016 to 2018. In the Vagelos Life Sciences and Management program at the University of Pennsylvania, from 2010 to 2014, I earned a BA in Biology from the College and a BS in Economics with a concentration in finance from the Wharton School. I work in English and in Mandarin. I work with people in Boston, New York, Philadelphia, Shanghai, and Beijing."
 
 insights:
   eyebrow: "LinkedIn"
   heading_before: "Insights"
   schedule: "I post regularly about bridging life sciences and business."
-  philosophy: "The posts are free. I use the same thinking in the posts that I use with the people who hire me."
+  philosophy: "The posts are free. The thinking in them is the thinking I use with the people who hire me."
   offer: 'To request a snapshot of your science, your portfolio, or your search area, comment "snapshot" on a post or send me a note.'
 
 intro:
   eyebrow: "Intro call"
   heading_before: "Book time with Katherine"
   heading_em: "for an intro call"
-  text: "Tell me what you are working on, and we can set a time to talk."
+  text: "Tell me what you are working on. We can set a time to talk."
   cta: "Book an intro call"
 
 proof:
@@ -83,17 +96,17 @@ work:
     - number: "01"
       title: "Individualized neoantigen therapy"
       problem: "A cancer therapy built around one patient's antigens does not fit a standard product pitch."
-      done: "Katherine Cheng worked in business development for Moderna's individualized neoantigen therapy in oncology."
-      mattered: "The Moderna program had both the science and the commercial work."
+      done: "Katherine Cheng worked in business development at Moderna from August 2021 to April 2026 on individualized neoantigen therapy in oncology."
+      mattered: "The program included both the science and the commercial work."
     - number: "02"
       title: "Biopharma strategy"
-      problem: "A biopharma asset can lack a commercial plan. An acquisition can lack due diligence."
-      done: "Katherine Cheng was Project Leader in the Healthcare Practice at Boston Consulting Group. She worked on commercial plans and the review of acquisitions."
+      problem: "A biopharma asset can lack a commercial plan. An acquisition can lack a review."
+      done: "Katherine Cheng was Project Leader in the healthcare and biopharma practice at Boston Consulting Group from August 2014 to August 2021. She led commercial plans and the review of acquisitions."
       mattered: "The decision had a commercial plan and due diligence."
     - number: "03"
       title: "A therapeutic human papillomavirus vaccine"
       problem: "A therapeutic vaccine needed a partner, and the scientists needed an investor presentation."
-      done: "Katherine Cheng prepared an investor presentation for a therapeutic human papillomavirus vaccine at the Pennsylvania Small Business Development Center."
+      done: "As a life sciences consultant at the Pennsylvania Small Business Development Center, Katherine Cheng prepared an investor presentation for a therapeutic human papillomavirus vaccine."
       mattered: "The presentation led to a license with a biotech."
 
 help:
@@ -104,24 +117,24 @@ help:
   audiences:
     - number: "01"
       title: "Scientists"
-      pain: "You have a promising result and a grant deadline, and you do not know who would license it."
-      help: "You walk into the grant and the licensing conversation knowing who wants it and why."
+      pain: "You have a result you need to license and a grant deadline. You do not yet know who would take it."
+      help: "You walk into the grant and the licensing conversation knowing who wants it and why they want it."
     - number: "02"
       title: "Tech transfer offices"
-      note: "Universities and hospitals"
-      pain: "You have a pile of disclosures on your desk, and a revenue target to hit this year."
-      help: "You know which disclosures a partner wants, and you walk into the meeting with a clear ask."
+      note: "Hospitals and universities"
+      pain: "You have a stack of disclosures, and a revenue target to meet this year."
+      help: "You know which disclosures a partner wants, and you walk into the meeting with a clear request."
     - number: "03"
       title: "Pharma and investors"
-      note: "External innovation and family offices"
+      note: "External innovation teams and investors, including family offices"
       pain: "You need an asset your competitors have not found yet."
       help: "You see university and hospital science before it is a pitch, and you know what is worth your time."
     - number: "04"
       title: "Life sciences teams"
       note: "Research, tech transfer, business development, and investors"
       wide: true
-      pain: "Your team is buried in manual work. The same searches, summaries, and updates take the day."
-      help: "Your people keep the judgment and the relationships, and agents take the searches, summaries, and updates."
+      pain: "Your team spends the day on the same searches, summaries, and updates."
+      help: "Your people keep the judgment calls and the relationships, and agents take the repetitive searches, summaries, and updates."
 
 contact:
   eyebrow: "Contact"

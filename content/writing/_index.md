@@ -1,6 +1,6 @@
 ---
 title: Writing
-description: Longer notes will go here when they are ready.
+description: Essays will appear here when they are ready.
 ---
 
-Longer notes will go here when they are ready.
+Essays will appear here when they are ready.
